@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/unified-data-hub/static/css/main.f359ec28.css",
+    "main.js": "/unified-data-hub/static/js/main.3e6e0a42.js",
+    "index.html": "/unified-data-hub/index.html",
+    "main.f359ec28.css.map": "/unified-data-hub/static/css/main.f359ec28.css.map",
+    "main.3e6e0a42.js.map": "/unified-data-hub/static/js/main.3e6e0a42.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f359ec28.css",
+    "static/js/main.3e6e0a42.js"
+  ]
+}
